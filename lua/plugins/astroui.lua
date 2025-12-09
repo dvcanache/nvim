@@ -9,7 +9,7 @@ return {
   ---@type AstroUIOpts
   opts = {
     -- change colorscheme
-    colorscheme = "murphy",
+    colorscheme = "zaibatsu",
     -- AstroUI allows you to easily modify highlight groups easily for any and all colorschemes
     highlights = {
       init = { -- this table overrides highlights in all themes
@@ -29,6 +29,11 @@ return {
         AvanteConflictCurrent = { bg = "#771111" },
         AvanteConflictIncomingLabel = { bg = "#11aa11" },
         AvanteConflictIncoming = { bg = "#114411" },
+      },
+      zaibatsu = { -- a table of overrides/changes when applying the zaibatsu theme
+        Pmenu = { bg = "#000060" },
+        PmenuKind = { bg = "#000060" },
+        statusline = { bg = "#000060" },
       },
     },
     -- Icons can be configured throughout the interface
